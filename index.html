@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crestline Architecture</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============================================================
+     NAV BAR (STICKY)
+============================================================ -->
+<nav class="site-nav" id="siteNav">
+    <div class="nav-inner">
+        <a href="#cover" class="nav-logo">
+            <span class="nav-logo-mark"></span>
+            <span class="nav-logo-name">CRESTLINE</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links" id="navLinks">
+            <a href="#about"    class="nav-link">About</a>
+            <a href="#vision"   class="nav-link">Vision</a>
+            <a href="#services" class="nav-link">Services</a>
+            <a href="#projects" class="nav-link">Work</a>
+            <a href="#legacy"   class="nav-link">Legacy</a>
+            <a href="#contact"  class="nav-link nav-cta">Contact</a>
+        </div>
+    </div>
+</nav>
+
+<!-- ============================================================
+     COVER / HERO
+============================================================ -->
+<section class="cover-page" id="cover">
+
+    <header class="brand-header">
+        <div class="brand-logo">
+            <span class="logo-mark"></span>
+            <span class="brand-name">CRESTLINE</span>
+        </div>
+        <p class="brand-tagline">Architecture · Interiors · Urbanism</p>
+    </header>
+
+    <!-- DESKTOP editorial layout -->
+    <div class="editorial-layout desktop-only">
+        <div class="left-page">
+            <div class="image-wrapper">
+                <img src="images/ar1.avif" alt="Featured architectural project — Crestline Architecture">
+                <div class="image-overlay"></div>
+            </div>
+            <div class="intro-section">
+                <p class="intro-label">Crestline Architecture</p>
+                <h1 class="intro-title">Introduction</h1>
+                <p class="intro-text">
+                    Crestline Architecture shapes spaces through thoughtful design, contextual sensitivity, and timeless craftsmanship. Our work spans residential, commercial, and cultural projects — each leaving a lasting impression on the built environment.
+                </p>
+            </div>
+        </div>
+        <div class="toc-divider">
+            <div class="toc-divider-text">Table of Content</div>
+        </div>
+        <div class="right-page">
+            <nav class="toc-menu" aria-label="Page sections">
+                <a href="#about"    class="toc-item"><span class="toc-text">About Us</span><span class="toc-number">01</span></a>
+                <a href="#vision"   class="toc-item"><span class="toc-text">Our Vision</span><span class="toc-number">02</span></a>
+                <a href="#services" class="toc-item"><span class="toc-text">Our Services</span><span class="toc-number">03</span></a>
+                <a href="#projects" class="toc-item"><span class="toc-text">Our Work</span><span class="toc-number">04</span></a>
+                <a href="#legacy"   class="toc-item"><span class="toc-text">Legacy</span><span class="toc-number">05</span></a>
+                <a href="#contact"  class="toc-item"><span class="toc-text">Contact</span><span class="toc-number">06</span></a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- MOBILE hero layout -->
+    <div class="mobile-hero mobile-only">
+        <div class="mobile-hero-image">
+            <img src="images/ar1.avif" alt="Featured architectural project">
+            <div class="mobile-hero-overlay">
+                <h1 class="mobile-hero-title">Introduction</h1>
+                <p class="mobile-hero-text">Shaping spaces through thoughtful design and timeless craftsmanship.</p>
+                <a href="#about" class="mobile-hero-btn">Explore Our Work</a>
+            </div>
+        </div>
+        <nav class="mobile-toc" aria-label="Page sections">
+            <div class="mobile-toc-header">Table of Content</div>
+            <a href="#about"    class="mobile-toc-item"><span>About Us</span><span class="mtoc-num">01</span></a>
+            <a href="#vision"   class="mobile-toc-item"><span>Our Vision</span><span class="mtoc-num">02</span></a>
+            <a href="#services" class="mobile-toc-item"><span>Our Services</span><span class="mtoc-num">03</span></a>
+            <a href="#projects" class="mobile-toc-item"><span>Our Work</span><span class="mtoc-num">04</span></a>
+            <a href="#legacy"   class="mobile-toc-item"><span>Legacy</span><span class="mtoc-num">05</span></a>
+            <a href="#contact"  class="mobile-toc-item"><span>Contact</span><span class="mtoc-num">06</span></a>
+        </nav>
+    </div>
+
+    <div class="scroll-hint desktop-only" aria-hidden="true">
+        <span class="scroll-hint-line"></span>
+        <span class="scroll-hint-text">Scroll</span>
+    </div>
+
+</section>
+
+
+<!-- ============================================================
+     ABOUT
+============================================================ -->
+<section id="about" class="about-spread section-reveal">
+
+    <!-- Mobile About Header -->
+    <div class="mobile-section-header mobile-only">
+        <span class="section-eyebrow">Our Story</span>
+        <h2 class="mobile-section-title">About Us</h2>
+    </div>
+
+    <div class="about-left">
+        <div class="about-card reveal-item desktop-only">
+            <span class="section-eyebrow">Our Story</span>
+            <h2 class="about-title">About Us</h2>
+            <p class="about-description">
+                Crestline Architecture has evolved through a commitment to meaningful design and enduring spaces. We believe architecture should respond thoughtfully to context, culture, and the people who inhabit it — resulting in places that stand the test of time.
+            </p>
+        </div>
+        <!-- Mobile about description -->
+        <p class="about-description-mobile mobile-only reveal-item">
+            Crestline Architecture has evolved through a commitment to meaningful design and enduring spaces. We believe architecture should respond thoughtfully to context, culture, and the people who inhabit it — resulting in places that stand the test of time.
+        </p>
+
+        <div class="about-image reveal-item">
+            <img src="images/ar2.webp" alt="Crestline studio">
+        </div>
+
+        <div class="timeline-card reveal-item">
+            <div class="timeline-year">2020</div>
+            <div class="timeline-content">
+                <h4>A New Chapter</h4>
+                <p>Crestline expanded its portfolio through bold new projects that strengthened its identity as a progressive architectural practice — bridging heritage and innovation.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="about-right">
+        <div class="mission-section reveal-item">
+            <span class="section-eyebrow">What We Stand For</span>
+            <h2 class="mission-title">Our Mission</h2>
+            <div class="mission-grid">
+                <div class="mission-item">
+                    <div class="mission-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Design Excellence</h3>
+                    <p>Delivering architecture that balances beauty, functionality, and sustainability in every commission we undertake.</p>
+                </div>
+                <div class="mission-item">
+                    <div class="mission-icon">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Client Collaboration</h3>
+                    <p>Building strong, enduring relationships through open communication, shared vision, and mutual respect.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="service-grid reveal-item">
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                </div>
+                <h4>Architecture</h4>
+                <p>Innovative solutions for residential, commercial, and cultural spaces that endure and inspire.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <h4>Interiors</h4>
+                <p>Curated interior experiences that complement architectural intent and enrich daily life.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                </div>
+                <h4>Urbanism</h4>
+                <p>Strategic planning that shapes communities and public realms for present and future generations.</p>
+            </div>
+        </div>
+
+        <blockquote class="highlight-card reveal-item">
+            <p>"We create environments that inspire, endure, and enrich the lives of those who experience them — one thoughtful decision at a time."</p>
+        </blockquote>
+    </div>
+
+</section>
+
+
+<!-- ============================================================
+     VISION
+============================================================ -->
+<section id="vision" class="vision-spread section-reveal">
+
+    <div class="vision-header">
+        <div class="vision-title-wrap reveal-item">
+            <span class="section-eyebrow light">Our Direction</span>
+            <h2 class="vision-title">Our Vision</h2>
+        </div>
+
+        <div class="vision-timeline">
+            <div class="timeline-step reveal-item">
+                <div class="step-number">01</div>
+                <div class="timeline-dot"></div>
+                <h3>Sustainable Design</h3>
+                <p>Integrating environmentally conscious strategies into every phase — from concept to completion.</p>
+            </div>
+            <div class="timeline-step reveal-item">
+                <div class="step-number">02</div>
+                <div class="timeline-dot"></div>
+                <h3>Human-Centered Spaces</h3>
+                <p>Creating places that encourage wellbeing, collaboration, and genuine community engagement.</p>
+            </div>
+            <div class="timeline-step reveal-item">
+                <div class="step-number">03</div>
+                <div class="timeline-dot"></div>
+                <h3>Innovation</h3>
+                <p>Embracing new technologies and creative methodologies to improve outcomes for all stakeholders.</p>
+            </div>
+            <div class="timeline-step reveal-item">
+                <div class="step-number">04</div>
+                <div class="timeline-dot"></div>
+                <h3>Cultural Identity</h3>
+                <p>Designing projects that genuinely celebrate the history and identity of their surroundings.</p>
+            </div>
+            <div class="timeline-step reveal-item">
+                <div class="step-number">05</div>
+                <div class="timeline-dot"></div>
+                <h3>Collaborative Practice</h3>
+                <p>Building meaningful partnerships with clients, consultants, and all project stakeholders.</p>
+            </div>
+            <div class="timeline-step reveal-item">
+                <div class="step-number">06</div>
+                <div class="timeline-dot"></div>
+                <h3>Lasting Impact</h3>
+                <p>Delivering architecture that remains relevant, adaptable, and inspiring across generations.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="vision-content">
+        <div class="vision-notes">
+            <div class="note-item reveal-item">
+                <h4>Research-Driven Design</h4>
+                <p>Every project begins by deeply understanding the context, climate, and the people it will serve. This foundation shapes every decision that follows.</p>
+            </div>
+            <div class="note-item reveal-item">
+                <h4>Adaptive Strategies</h4>
+                <p>Flexible design systems allow buildings to evolve gracefully with changing needs — remaining useful and beautiful across decades of use.</p>
+            </div>
+            <div class="note-item reveal-item">
+                <h4>Material Innovation</h4>
+                <p>We explore responsible materials that balance durability, aesthetics, and performance, always considering lifecycle and environmental footprint.</p>
+            </div>
+        </div>
+
+        <div class="vision-years">
+            <div class="year-item reveal-item">
+                <span class="year">2022</span>
+                <p>Launched expanded sustainable design initiatives across all active commissions.</p>
+            </div>
+            <div class="year-item reveal-item">
+                <span class="year">2023</span>
+                <p>Introduced collaborative digital workflows — bringing clients inside the design process in real time.</p>
+            </div>
+            <div class="year-item reveal-item">
+                <span class="year">2024</span>
+                <p>Strengthened focus on urban and community-scale projects, growing impact beyond single buildings.</p>
+            </div>
+        </div>
+
+        <div class="vision-gallery">
+            <div class="gallery-item reveal-item">
+                <img src="images/ar3.jpg" alt="Contemporary Form — Crestline project">
+                <div class="gallery-content">
+                    <h4>Contemporary Form</h4>
+                    <p>Exploring bold geometries and timeless architectural expression that respects context.</p>
+                </div>
+            </div>
+            <div class="gallery-item reveal-item">
+                <img src="images/ar4.jpg" alt="Urban Perspectives — Crestline project">
+                <div class="gallery-content">
+                    <h4>Urban Perspectives</h4>
+                    <p>Connecting architecture with the evolving character and vitality of cities.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ============================================================
+     SERVICES
+============================================================ -->
+<section id="services" class="services-spread section-reveal">
+
+    <div class="services-left">
+        <div class="reveal-item">
+            <span class="section-eyebrow">What We Do</span>
+            <h2 class="services-title">Our Services</h2>
+        </div>
+
+        <div class="service-list">
+            <div class="service-entry reveal-item">
+                <div class="service-entry-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+                </div>
+                <div class="service-content">
+                    <h3>Architectural Design</h3>
+                    <p>We develop innovative architectural solutions tailored to residential, commercial, and institutional environments — from early concept through construction administration.</p>
+                </div>
+            </div>
+            <div class="service-entry reveal-item">
+                <div class="service-entry-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+                </div>
+                <div class="service-content">
+                    <h3>Interior Design</h3>
+                    <p>Our interior concepts balance aesthetics, functionality, and user experience — creating inspiring environments that feel purposeful from every angle.</p>
+                </div>
+            </div>
+            <div class="service-entry reveal-item">
+                <div class="service-entry-icon">
+                    <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10"/></svg>
+                </div>
+                <div class="service-content">
+                    <h3>Urban Planning</h3>
+                    <p>We design urban strategies that strengthen communities, improve connectivity, and encourage responsible, sustainable growth across city scales.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="process-card reveal-item">
+            <h4 class="process-title">How We Work</h4>
+            <div class="process-steps">
+                <div class="process-step">
+                    <div class="process-dot"></div>
+                    <div>
+                        <h5>Discover</h5>
+                        <p>Understanding your goals, site context, and project requirements in depth.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="process-dot"></div>
+                    <div>
+                        <h5>Design</h5>
+                        <p>Translating insights into layered architectural concepts and refined proposals.</p>
+                    </div>
+                </div>
+                <div class="process-step">
+                    <div class="process-dot"></div>
+                    <div>
+                        <h5>Deliver</h5>
+                        <p>Executing projects with precision, transparency, and lasting excellence.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="services-right">
+        <div class="services-image reveal-item">
+            <img src="images/ar5.jpg" alt="Crestline Architecture — built work">
+        </div>
+
+        <div class="stats-card reveal-item">
+            <h3>Performance Insights</h3>
+            <p>Crestline Architecture continuously measures design quality and client satisfaction to set new benchmarks.</p>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-circle">
+                        <svg viewBox="0 0 100 100" class="stat-ring">
+                            <circle cx="50" cy="50" r="42" class="stat-ring-bg"/>
+                            <circle cx="50" cy="50" r="42" class="stat-ring-fill" style="--pct:96"/>
+                        </svg>
+                        <span class="stat-number">96%</span>
+                    </div>
+                    <span class="stat-label">Client Satisfaction</span>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-circle">
+                        <svg viewBox="0 0 100 100" class="stat-ring">
+                            <circle cx="50" cy="50" r="42" class="stat-ring-bg"/>
+                            <circle cx="50" cy="50" r="42" class="stat-ring-fill" style="--pct:92"/>
+                        </svg>
+                        <span class="stat-number">92%</span>
+                    </div>
+                    <span class="stat-label">Project Efficiency</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="insight-card reveal-item">
+            <h3>Design Philosophy</h3>
+            <p>We believe architecture should respond to people, place, and purpose — while embracing innovation and sustainability as core practices, not afterthoughts.</p>
+            <div class="insight-footer">
+                <div class="insight-stat">
+                    <strong>50+</strong>
+                    <span>Projects</span>
+                </div>
+                <div class="insight-stat">
+                    <strong>12</strong>
+                    <span>Awards</span>
+                </div>
+                <div class="insight-stat">
+                    <strong>8</strong>
+                    <span>Countries</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ============================================================
+     PROJECTS / CREATIVE WORK
+============================================================ -->
+<section id="projects" class="creative-spread section-reveal">
+
+    <div class="creative-header">
+        <div class="creative-title-block reveal-item">
+            <span class="section-eyebrow">Crestline Portfolio</span>
+            <h2 class="creative-title">Our Creative Work</h2>
+            <p class="creative-description">Through innovation and thoughtful execution, Crestline Architecture delivers projects that redefine contemporary experiences and contribute meaningfully to the built environment — city by city.</p>
+        </div>
+        <div class="creative-feature-image reveal-item">
+            <img src="images/ar6.jpg" alt="Featured architectural project — Crestline Architecture">
+        </div>
+    </div>
+
+    <div class="creative-content">
+        <div class="project-highlights">
+            <h3 class="reveal-item">Featured Projects</h3>
+            <div class="highlight-item reveal-item">
+                <span class="highlight-tag">Mixed Use</span>
+                <h4>Urban Innovation Hub</h4>
+                <p>A mixed-use development designed to encourage collaboration, sustainability, and genuine community interaction — a new anchor for its district.</p>
+            </div>
+            <div class="highlight-item reveal-item">
+                <span class="highlight-tag">Residential</span>
+                <h4>Horizon Residences</h4>
+                <p>Luxury residential spaces that prioritise natural light, spatial flexibility, and timeless architectural expression across 48 homes.</p>
+            </div>
+            <div class="highlight-item reveal-item">
+                <span class="highlight-tag">Cultural</span>
+                <h4>Civic Cultural Center</h4>
+                <p>A public institution that strengthens local identity through inclusive, adaptable design strategies rooted in community voice.</p>
+            </div>
+        </div>
+
+        <div class="global-section reveal-item">
+            <div class="global-section-header">
+                <span class="section-eyebrow light">Global Reach</span>
+                <h3>Where We Build</h3>
+            </div>
+            <div class="map-container">
+                <img src="images/ar7.jpg" alt="Crestline global project map">
+            </div>
+            <div class="global-stats">
+                <div class="stat-column">
+                    <h4>18+</h4>
+                    <span>Cities</span>
+                    <p>Expanding architectural impact across diverse urban landscapes worldwide.</p>
+                </div>
+                <div class="stat-column">
+                    <h4>50+</h4>
+                    <span>Projects</span>
+                    <p>Delivering thoughtful, transformative environments across every typology.</p>
+                </div>
+                <div class="stat-column">
+                    <h4>12</h4>
+                    <span>Awards</span>
+                    <p>Recognised for excellence in design, innovation, and sustainable practice.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ============================================================
+     LEGACY
+============================================================ -->
+<section id="legacy" class="legacy-spread section-reveal">
+
+    <div class="legacy-left">
+        <div class="values-section">
+            <div class="value-item reveal-item">
+                <span class="value-dot"></span>
+                <div class="value-content">
+                    <h4>Integrity in Design</h4>
+                    <p>We approach every commission with honesty, responsibility, and an unwavering commitment to solutions that respect both the client's vision and the broader social context of each project.</p>
+                </div>
+            </div>
+            <div class="value-item reveal-item">
+                <span class="value-dot"></span>
+                <div class="value-content">
+                    <h4>Long-Term Thinking</h4>
+                    <p>Architecture extends far beyond the moment of completion. We design spaces capable of adapting to changing needs while remaining relevant, beautiful, and meaningful for future generations.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="editorial-block reveal-item">
+            <h2 class="editorial-title">Building with Purpose</h2>
+            <p class="editorial-text">At Crestline Architecture, meaningful design begins with listening. Every site carries its own identity, every community possesses unique needs, and every client brings aspirations that deserve careful, considered interpretation.</p>
+            <p class="editorial-text">Our role is to transform these insights into spaces that balance innovation with practicality, ambition with responsibility, and contemporary expression with timeless value.</p>
+        </div>
+
+        <div class="legacy-image reveal-item">
+            <img src="images/ar8.jpg" alt="Crestline — architectural perspective">
+        </div>
+
+        <div class="closing-banner reveal-item">
+            <p>Architecture has the power to influence how people live, work, connect, and thrive. Our commitment is to create places that leave a lasting, positive impact on individuals, communities, and the cities of tomorrow.</p>
+        </div>
+    </div>
+
+    <div class="legacy-right">
+        <div class="perspective-image reveal-item">
+            <img src="images/ar9.jpg" alt="Urban architecture — Crestline">
+        </div>
+
+        <div class="expertise-grid">
+            <div class="expertise-card reveal-item">
+                <h4>Residential</h4>
+                <p>Human-centred homes designed to inspire comfort, flexibility, and lasting wellbeing.</p>
+            </div>
+            <div class="expertise-card reveal-item">
+                <h4>Commercial</h4>
+                <p>Productive environments that strengthen brand identity and encourage innovation.</p>
+            </div>
+            <div class="expertise-card reveal-item">
+                <h4>Cultural</h4>
+                <p>Public spaces that celebrate community, heritage, and rich shared experiences.</p>
+            </div>
+            <div class="expertise-card reveal-item">
+                <h4>Urban</h4>
+                <p>Strategic interventions that improve connectivity, resilience, and quality of life at scale.</p>
+            </div>
+        </div>
+
+        <div class="legacy-metrics">
+            <div class="metric-item reveal-item">
+                <div class="metric-circle">25+</div>
+                <div class="metric-content">
+                    <h5>Years of Practice</h5>
+                    <p>Decades of accumulated expertise guiding projects from early concept through completion and beyond.</p>
+                </div>
+            </div>
+            <div class="metric-item reveal-item">
+                <div class="metric-circle">60+</div>
+                <div class="metric-content">
+                    <h5>Completed Works</h5>
+                    <p>A diverse portfolio reflecting adaptability, precision, and consistently high design standards.</p>
+                </div>
+            </div>
+            <div class="metric-item reveal-item">
+                <div class="metric-circle">100%</div>
+                <div class="metric-content">
+                    <h5>Client Commitment</h5>
+                    <p>Every relationship is built upon trust, transparency, and a genuine shared stake in success.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="legacy-note reveal-item">
+            <h3>Looking Forward</h3>
+            <p>As we continue to evolve, Crestline Architecture remains dedicated to shaping environments that are sustainable, inclusive, and enduring. The future of architecture lies not only in what we build — but in how thoughtfully we choose to build it.</p>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ============================================================
+     CONTACT
+============================================================ -->
+<section id="contact" class="contact-spread section-reveal">
+
+    <div class="contact-left">
+        <span class="contact-label reveal-item">Get in Touch</span>
+        <h2 class="contact-title reveal-item">Let's Build Something Meaningful.</h2>
+        <p class="contact-intro reveal-item">Every project begins with a conversation. Whether you're planning a new development, reimagining an existing space, or simply exploring possibilities — our team is ready to collaborate with you.</p>
+        <p class="contact-intro reveal-item">At Crestline Architecture, thoughtful design emerges through partnership, curiosity, and a shared vision. We invite you to reach out and begin.</p>
+
+        <div class="contact-info-cards reveal-item">
+            <a href="tel:+919876543210" class="contact-info-card">
+                <div class="contact-info-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.16 6.16l1.37-.87a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                    <span class="contact-info-label">Phone</span>
+                    <p>+91 98765 43210</p>
+                </div>
+            </a>
+            <a href="mailto:hello@crestlinearchitecture.com" class="contact-info-card">
+                <div class="contact-info-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                    <span class="contact-info-label">Email</span>
+                    <p>hello@crestlinearchitecture.com</p>
+                </div>
+            </a>
+            <div class="contact-info-card">
+                <div class="contact-info-icon">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                    <span class="contact-info-label">Office</span>
+                    <p>42 Horizon Avenue, Bengaluru, Karnataka 560001</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="contact-image reveal-item">
+            <img src="images/ar10.jpg" alt="Crestline Architecture — studio">
+        </div>
+    </div>
+
+    <div class="contact-right">
+        <div class="contact-form-wrap reveal-item">
+            <h3>Start a Conversation</h3>
+            <p class="form-intro">Tell us about your project and we'll get back to you within one business day.</p>
+
+            <form class="contact-form" id="contactForm" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="name">Full Name <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="Your full name" autocomplete="name" required>
+                        <span class="field-error" id="nameError">Please enter your name.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" required>
+                        <span class="field-error" id="emailError">Please enter a valid email.</span>
+                    </div>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="phone">Phone Number <span class="required">*</span></label>
+                        <input type="tel" id="phone" name="phone" placeholder="+91 00000 00000" autocomplete="tel" required>
+                        <span class="field-error" id="phoneError">Please enter your phone number.</span>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Service Area <span class="required">*</span></label>
+                        <select id="service" name="service" required>
+                            <option value="">Select a service</option>
+                            <option>Residential Architecture</option>
+                            <option>Commercial Architecture</option>
+                            <option>Interior Design</option>
+                            <option>Urban Planning</option>
+                            <option>Consultation</option>
+                            <option>Other</option>
+                        </select>
+                        <span class="field-error" id="serviceError">Please select a service.</span>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="message">About Your Project <span class="required">*</span></label>
+                    <textarea id="message" name="message" rows="5" placeholder="Share your vision, goals, and any details you'd like us to know…" required></textarea>
+                    <span class="field-error" id="messageError">Please describe your project.</span>
+                </div>
+                <button type="submit" class="submit-button">
+                    <span class="submit-text">Send Enquiry</span>
+                    <svg class="submit-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+                </button>
+                <div class="form-success" id="formSuccess" role="alert">
+                    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                    <p>Thank you — our team will be in touch shortly.</p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+</section>
+
+
+<!-- ============================================================
+     FOOTER
+============================================================ -->
+<footer class="site-footer">
+    <div class="footer-inner">
+        <div class="footer-brand">
+            <span class="logo-mark"></span>
+            <span class="brand-name">CRESTLINE</span>
+        </div>
+        <p class="footer-tagline">Architecture · Interiors · Urbanism</p>
+        <p class="footer-copy">© 2024 Crestline Architecture. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="script.js" defer></script>
+</body>
+</html>
